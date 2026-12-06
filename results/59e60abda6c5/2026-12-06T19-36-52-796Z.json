@@ -1,0 +1,248 @@
+{
+  "url": "https://www.annertech.com/",
+  "name": "Annertech",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1796585812796,
+  "date": "2026-12-06T19:36:52.796Z",
+  "runId": "2026-12-06T19-36-46-245Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 54833,
+  "error": null,
+  "variance": {
+    "min": 68,
+    "max": 74,
+    "spread": 6,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.annertech.com/",
+    "finalUrl": "https://www.annertech.com/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 74,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 3573,
+      "lcp": 4914,
+      "si": 3573,
+      "tbt": 34,
+      "tti": 6501,
+      "cls": 0.002,
+      "ttfb": 712,
+      "maxPotentialFid": 66,
+      "serverResponseTime": 184,
+      "networkRtt": 0.1,
+      "networkServerLatency": 143.5
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 186.1,
+      "resourceLoadDelay": 113.1,
+      "resourceLoadDuration": 557,
+      "elementRenderDelay": 16.3
+    },
+    "weight": {
+      "total": 1035478,
+      "requests": 48,
+      "mainDocument": 409379,
+      "byType": {
+        "total": {
+          "bytes": 1035478,
+          "requests": 46
+        },
+        "document": {
+          "bytes": 410198,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 347152,
+          "requests": 20
+        },
+        "font": {
+          "bytes": 152999,
+          "requests": 3
+        },
+        "image": {
+          "bytes": 99099,
+          "requests": 15
+        },
+        "other": {
+          "bytes": 16997,
+          "requests": 4
+        },
+        "stylesheet": {
+          "bytes": 9033,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 301436,
+          "requests": 7
+        }
+      },
+      "scripts": 20,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 300617,
+      "mainThreadMs": 49.3,
+      "top": [
+        {
+          "entity": "Cookiebot",
+          "bytes": 161005,
+          "mainThreadMs": 29.5,
+          "byType": {
+            "script": 160077,
+            "other": 928
+          },
+          "typedBytes": 161005
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 138569,
+          "mainThreadMs": 19.6,
+          "byType": {
+            "script": 138569
+          },
+          "typedBytes": 138569
+        },
+        {
+          "entity": "JSDelivr CDN",
+          "bytes": 1043,
+          "mainThreadMs": 0.2,
+          "byType": {
+            "script": 1043
+          },
+          "typedBytes": 1043
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 794.6,
+      "byGroup": {
+        "scriptEvaluation": 260.6,
+        "other": 259.8,
+        "styleLayout": 111.1,
+        "scriptParseCompile": 64.9,
+        "parseHTML": 57.1,
+        "paintCompositeRender": 30.5,
+        "garbageCollection": 10.6
+      },
+      "bootupMs": 273.4,
+      "longTasks": 3,
+      "longestTaskMs": 66
+    },
+    "dom": {
+      "elements": 1840,
+      "depth": 22,
+      "maxChildren": 503
+    },
+    "waste": {
+      "unusedJsBytes": 127161,
+      "unusedCssBytes": 16177,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 5152,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 1361,
+      "renderBlockingCount": 9,
+      "poorlyCachedBytes": 320337.33400201745,
+      "poorlyCachedCount": 37
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 27,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 19
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 3587.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-06T19:37:03.913Z",
+      "runtimeMs": 8471.5
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 745.7,
+    "resourceLoadDelay": 0,
+    "resourceLoadDuration": 1374.6,
+    "elementRenderDelay": 14.8
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "drupal",
+      "name": "Drupal",
+      "icon": "Drupal",
+      "version": "11",
+      "source": "meta",
+      "raw": "Drupal 11 (https://www.drupal.org)"
+    },
+    "probe": {
+      "metas": [
+        "Drupal 11 (https://www.drupal.org)"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 15,
+    "passes": 1587,
+    "incomplete": 33,
+    "violationRules": 1,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 15,
+        "help": "All page content should be contained by landmarks"
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
