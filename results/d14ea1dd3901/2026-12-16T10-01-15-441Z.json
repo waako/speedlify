@@ -1,0 +1,229 @@
+{
+  "url": "https://tinkering.space/",
+  "name": "Tinkering Space",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1797415275441,
+  "date": "2026-12-16T10:01:15.441Z",
+  "runId": "2026-12-16T10-00-04-249Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 45485,
+  "error": null,
+  "variance": {
+    "min": 98,
+    "max": 99,
+    "spread": 1,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://tinkering.space/",
+    "finalUrl": "https://tinkering.space/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1226,
+      "lcp": 1976,
+      "si": 1226,
+      "tbt": 0,
+      "tti": 1976,
+      "cls": 0,
+      "ttfb": 613,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 207,
+      "networkRtt": 0,
+      "networkServerLatency": 12.8
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 208.4,
+      "elementRenderDelay": 218.5
+    },
+    "weight": {
+      "total": 153110,
+      "requests": 17,
+      "mainDocument": 7647,
+      "byType": {
+        "total": {
+          "bytes": 151307,
+          "requests": 14
+        },
+        "font": {
+          "bytes": 87073,
+          "requests": 4
+        },
+        "image": {
+          "bytes": 33520,
+          "requests": 6
+        },
+        "stylesheet": {
+          "bytes": 14654,
+          "requests": 2
+        },
+        "script": {
+          "bytes": 8413,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 7647,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "other": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 2,
+      "fonts": 4
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 208.5,
+      "byGroup": {
+        "other": 99,
+        "styleLayout": 50.7,
+        "scriptEvaluation": 28.2,
+        "parseHTML": 14.9,
+        "paintCompositeRender": 11.8,
+        "scriptParseCompile": 3.9
+      },
+      "bootupMs": 13.6,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 445,
+      "depth": 24,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 463,
+      "renderBlockingCount": 2,
+      "poorlyCachedBytes": 84264.8369273743,
+      "poorlyCachedCount": 13
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 25,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 19,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": 1,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 18
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 3486,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-16T10:01:33.366Z",
+      "runtimeMs": 6607
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1126.7,
+    "elementRenderDelay": 520
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "drupal",
+      "name": "Drupal",
+      "icon": "Drupal",
+      "version": "11",
+      "source": "meta",
+      "raw": "Drupal 11 (https://www.drupal.org)"
+    },
+    "probe": {
+      "metas": [
+        "Drupal 11 (https://www.drupal.org)"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6acd981c94e3746-PDX",
+      "server": "cloudflare"
+    },
+    "violations": 1,
+    "passes": 724,
+    "incomplete": 14,
+    "violationRules": 1,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Page should contain a level-one heading"
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
