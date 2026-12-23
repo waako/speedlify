@@ -1,0 +1,3 @@
+{"version":1,"url":"https://www.fisheriesireland.ie/","updated":"2026-12-23T15:05:05.711Z","points":[
+{"t":1798038187344,"gen":"Drupal 11 (https://www.drupal.org); Commerce 3","performance":51,"accessibility":99,"best-practices":96,"seo":92,"lcp":7850,"cls":0.058,"tbt":448,"fcp":4070,"si":5750,"ttfb":671,"total":5406209,"requests":105,"bytes":438272,"mainThreadMs":200.5,"unusedJsBytes":139079,"unusedCssBytes":83267,"mainThreadTotal":6524.8,"longTasks":20,"elements":1798,"failingCount":1,"failingNodes":1,"axeViolations":3,"axePasses":1431,"field-lcp":2025,"field-inp":113,"field-cls":0.04,"field-fcp":1134,"field-ttfb":543,"bench":2530.5,"runs":3,"reqRuns":3,"ms":118250,"spread":19}
+]}
