@@ -56,7 +56,7 @@ export default {
 			sites: [
 				{ name: "Annertech", url: "https://www.annertech.com/" },
 				{ name: "Tinkering Space", url: "https://tinkering.space/" },
-				{ name: "Open Code", url: "https://opencode.xyz/" },
+				{ name: "IFI", url: "https://www.fisheriesireland.ie/" },
 			],
 		},
 	},
