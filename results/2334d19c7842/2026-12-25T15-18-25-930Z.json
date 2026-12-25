@@ -1,0 +1,350 @@
+{
+  "url": "https://www.fisheriesireland.ie/",
+  "name": "IFI",
+  "group": "example",
+  "groupName": "Example",
+  "timestamp": 1798211905930,
+  "date": "2026-12-25T15:18:25.930Z",
+  "runId": "2026-12-25T15-18-18-871Z",
+  "formFactor": "mobile",
+  "requestedRuns": 3,
+  "completedRuns": 3,
+  "durationMs": 102461,
+  "error": null,
+  "variance": {
+    "min": 46,
+    "max": 68,
+    "spread": 22,
+    "runs": 3
+  },
+  "lab": {
+    "requestedUrl": "https://www.fisheriesireland.ie/",
+    "finalUrl": "https://www.fisheriesireland.ie/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 68,
+      "accessibility": 96,
+      "best-practices": 96,
+      "seo": 92,
+      "agentic-browsing": 99
+    },
+    "timings": {
+      "fcp": 4085,
+      "lcp": 5457,
+      "si": 4085,
+      "tbt": 149,
+      "tti": 8421,
+      "cls": 0.058,
+      "ttfb": 716,
+      "maxPotentialFid": 153,
+      "serverResponseTime": 116,
+      "networkRtt": 0.1,
+      "networkServerLatency": 373.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 117.7,
+      "elementRenderDelay": 625.7
+    },
+    "weight": {
+      "total": 1139902,
+      "requests": 94,
+      "mainDocument": 291664,
+      "byType": {
+        "total": {
+          "bytes": 1124661,
+          "requests": 89
+        },
+        "script": {
+          "bytes": 454733,
+          "requests": 22
+        },
+        "document": {
+          "bytes": 291664,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 169445,
+          "requests": 15
+        },
+        "font": {
+          "bytes": 88958,
+          "requests": 3
+        },
+        "other": {
+          "bytes": 71888,
+          "requests": 43
+        },
+        "media": {
+          "bytes": 26591,
+          "requests": 3
+        },
+        "stylesheet": {
+          "bytes": 21382,
+          "requests": 2
+        },
+        "third-party": {
+          "bytes": 438326,
+          "requests": 55
+        }
+      },
+      "scripts": 22,
+      "stylesheets": 2,
+      "fonts": 3
+    },
+    "thirdParty": {
+      "count": 3,
+      "bytes": 438326,
+      "mainThreadMs": 154.8,
+      "top": [
+        {
+          "entity": "Usercentrics CMP",
+          "bytes": 239379,
+          "mainThreadMs": 102.9,
+          "byType": {
+            "script": 177497,
+            "other": 61068,
+            "image": 814
+          },
+          "typedBytes": 239379
+        },
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 194506,
+          "mainThreadMs": 49.3,
+          "byType": {
+            "script": 194506
+          },
+          "typedBytes": 194506
+        },
+        {
+          "entity": "Browser-Update.org",
+          "bytes": 4441,
+          "mainThreadMs": 2.6,
+          "byType": {
+            "script": 4441
+          },
+          "typedBytes": 4441
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 3577.4,
+      "byGroup": {
+        "other": 2080.1,
+        "scriptEvaluation": 956.9,
+        "styleLayout": 210.8,
+        "garbageCollection": 119,
+        "scriptParseCompile": 81.7,
+        "paintCompositeRender": 79.8,
+        "parseHTML": 49.1
+      },
+      "bootupMs": 780.1,
+      "longTasks": 9,
+      "longestTaskMs": 153
+    },
+    "dom": {
+      "elements": 1804,
+      "depth": 25,
+      "maxChildren": 48
+    },
+    "waste": {
+      "unusedJsBytes": 140501,
+      "unusedCssBytes": 84578,
+      "legacyJsBytes": 16226,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 904,
+      "renderBlockingCount": 3,
+      "poorlyCachedBytes": 72535.54999999999,
+      "poorlyCachedCount": 5
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 33,
+      "failingNodes": 7,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 18,
+      "failing": [
+        {
+          "id": "image-size-responsive",
+          "title": "Serves images with low resolution",
+          "weight": 1,
+          "nodes": 3
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 10,
+      "failing": [
+        {
+          "id": "link-text",
+          "title": "Links do not have descriptive text",
+          "weight": 1,
+          "nodes": 1
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 27
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2936,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-25T15:19:00.639Z",
+      "runtimeMs": 14484.7
+    }
+  },
+  "throttledLcpBreakdown": {
+    "timeToFirstByte": 1127.1,
+    "elementRenderDelay": 11858.7
+  },
+  "field": {
+    "source": "crux",
+    "scope": "url",
+    "formFactor": "PHONE",
+    "collectionPeriod": {
+      "first": "2026-11-26",
+      "last": "2026-12-23"
+    },
+    "metrics": {
+      "lcp": {
+        "p75": 2031,
+        "rating": "good",
+        "distribution": {
+          "good": 81.6,
+          "needsImprovement": 10.2,
+          "poor": 8.3
+        }
+      },
+      "rtt": {
+        "p75": 110,
+        "rating": null,
+        "distribution": {
+          "good": 59.8,
+          "needsImprovement": 31.8,
+          "poor": 8.4
+        }
+      },
+      "cls": {
+        "p75": 0.04,
+        "rating": "good",
+        "distribution": {
+          "good": 80.3,
+          "needsImprovement": 14.8,
+          "poor": 5
+        }
+      },
+      "ttfb": {
+        "p75": 532,
+        "rating": "good",
+        "distribution": {
+          "good": 82.7,
+          "needsImprovement": 7.5,
+          "poor": 9.8
+        }
+      },
+      "fcp": {
+        "p75": 1135,
+        "rating": "good",
+        "distribution": {
+          "good": 86.5,
+          "needsImprovement": 6,
+          "poor": 7.6
+        }
+      },
+      "inp": {
+        "p75": 112,
+        "rating": "good",
+        "distribution": {
+          "good": 92.1,
+          "needsImprovement": 6.6,
+          "poor": 1.2
+        }
+      }
+    },
+    "cwvPass": true,
+    "cwvAssessed": 3
+  },
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "drupal",
+      "name": "Drupal",
+      "icon": "Drupal",
+      "version": "11",
+      "source": "meta",
+      "raw": "Drupal 11 (https://www.drupal.org); Commerce 3"
+    },
+    "probe": {
+      "metas": [
+        "Drupal 11 (https://www.drupal.org); Commerce 3"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": null,
+    "headers": {},
+    "violations": 9,
+    "passes": 1425,
+    "incomplete": 6,
+    "violationRules": 3,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 7,
+        "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one"
+      },
+      {
+        "id": "region",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "All page content should be contained by landmarks"
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
